@@ -31,7 +31,7 @@ Together, these documents are the source of truth for future learning, research,
 
 ## Project Status
 
-Repository initialization is complete. Phase 0 has not started, and no quantitative finance functionality, engineering environment, or production infrastructure has been initialized.
+Repository initialization is complete. Phase 0 — Quantitative Finance Orientation is in progress: Lessons 0.1 and 0.2 are complete, and the next action is to begin Lesson 0.3 — Anatomy of a Quantitative Strategy. No quantitative finance functionality, engineering environment, or production infrastructure has been initialized.
 
 ## Relationship with Aurum
 

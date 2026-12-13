@@ -1,6 +1,6 @@
 # Aurum Quant — Learning Charter
 
-> Version: 1.0.0 · Status: Accepted  
+> Version: 1.0.1 · Status: Accepted
 > 本文是 Aurum Quant 的长期学习章程。课程目录、学习状态和交接信息见 [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md)。
 
 ## 1. Background — 项目背景
@@ -99,6 +99,10 @@ Phase Session 应以本章程和最新 Roadmap 为准，在本阶段范围内根
 
 并非每节 Lesson 都需要编程，也并非每次实验都需要进入正式框架。概念练习、研究实验与正式工程项目应按实际需求区分。Engineering Objective 是候选学习成果，而不是必须立即启动的 Milestone。
 
+Conceptual Teaching 是每个 Lesson 的核心环节。Open Discussion、思考题和单节 Lesson Knowledge Check 可根据主题与学习者需要选用，但均为可选内容，不构成进入下一节 Lesson 的前置条件。学习者明确要求进入下一节 Lesson，即视为确认当前 Lesson 完成；这不代表已经通过所有可选检查，也不代表掌握了所有延伸内容，已完成知识仍可在后续 Lesson 中回顾或深化。
+
+Phase-level Knowledge Checkpoint、Completion Summary 和 Master Session Review 继续保留，用于阶段性整合、反思与路线治理，而不是为每节 Lesson 增设考试。Phase Session 应主动识别 Lesson 完成、Phase 完成、Session 切换及重要决策等 Repository 同步节点，并提供可直接交给 Coding Agent 的文档更新 Prompt，无需等待学习者每次主动提出。
+
 ## 6. Teaching Principles — 教学原则
 
 ### 6.1 First Principles & Mental Models
@@ -153,11 +157,11 @@ Phase Session 应以本章程和最新 Roadmap 为准，在本阶段范围内根
 
 ## 8. ML & AI Boundary — 扩展范围
 
-Financial Machine Learning 属于量化金融的自然扩展，涉及信号预测、因子模型、风险估计和金融模型评估。可以在可信数据和研究验证基础建立后探索，不必等待交易系统全部完成。
+Financial Machine Learning 属于量化金融的自然扩展，涉及信号预测、因子模型、风险估计和金融模型评估。Financial Machine Learning 与 Financial AI Applications 在 Aurum Quant 中作为扩展课程保留，不构成 Phase 0–6 核心课程的毕业条件；它们可以在可信数据和研究验证基础建立后探索，不必等待交易系统全部完成。
 
 Financial AI Agents 与通用 Agent Infrastructure 不应混为一谈。量化系统应提供可验证、可追溯的工具能力；Agent 可以利用这些能力组织研究和辅助分析，但不能替代关键计算的验证，也不默认获得下单权限。
 
-**待 Master Review 的开放问题：** 是否将通用 Agent 学习与编排基础设施作为独立长期学习方向，而在 Aurum Quant 内仅保留金融场景的应用及集成边界。本版暂不把通用 Agent 平台建设列为核心路线的必修内容。
+Machine Learning Platform 与 General-purpose Agent Infrastructure 分别作为更深入的专项学习方向；Aurum Quant 保留金融机器学习、金融 AI 应用及其与量化系统集成的知识边界，不承担通用平台建设。当前核心课程终点仍是完整的量化研究至模拟交易闭环。
 
 ## 9. Repository as Source of Truth — 长期记忆与会话治理
 

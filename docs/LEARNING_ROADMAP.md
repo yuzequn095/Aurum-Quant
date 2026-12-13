@@ -1,6 +1,6 @@
 # Aurum Quant — Learning & Exploration Roadmap
 
-> Version: 1.0.0 · Status: Accepted  
+> Version: 1.0.1 · Status: Accepted
 > 本文是课程目录、知识依赖及学习进度的统一信息源。长期目标、教学原则及协作方式见 [LEARNING_CHARTER.md](./LEARNING_CHARTER.md)。  
 > 本路线已完成审阅并由学习者确认接受；它仍是学习与探索路线，不是已承诺的工程 Milestone 计划。
 
@@ -9,7 +9,7 @@
 通过学习、研究实验与渐进式架构探索，建设一套个人可以实际使用的量化研究与交易系统，覆盖可信金融数据、策略研究与科学评估、历史回测、投资组合管理、风险控制、模拟交易执行及交易核算的完整生命周期，并为未来 ML、AI 及实盘交易保留合理扩展边界。
 
 - **核心课程（Core）**：Phase 0–6，建立完整研究至模拟交易的知识与系统闭环。
-- **扩展课程（Extension）**：Phase 7，金融机器学习及金融智能工具应用；可根据需求提前或延期。
+- **扩展课程（Extension）**：Phase 7A–7B，金融机器学习及金融智能工具应用；可根据需求提前或延期，不构成核心课程完成条件。
 - **专题选修（Electives）**：有明确研究动机后再深入的领域，不作为核心课程的完成条件。
 
 初始研究场景暂定为美股、日频或较低频、以历史行情为起点的系统化投资。可先采用简单的多头策略和有限的资产范围降低实验复杂度，不代表未来策略只能如此。
@@ -28,7 +28,7 @@
 | Research | Portfolio & Risk — 资金分配、核算、风险、优化与归因 | Phase 5 |
 | Engineering | Trading Systems & Financial Infrastructure — 订单、执行、对账、状态、可靠性 | Phase 6 |
 | Extension | Financial Machine Learning — 特征、预测、模型评估与风险 | Phase 7A |
-| Extension | Financial AI Applications — 金融研究辅助、工具接入与监督 | Phase 7B（范围待审阅） |
+| Extension | Financial AI Applications — 金融研究辅助、工具接入与监督 | Phase 7B |
 
 ```mermaid
 flowchart TD
@@ -54,7 +54,7 @@ flowchart TD
 
 | Phase | Title | Key Outcome | Status |
 | --- | --- | --- | --- |
-| 0 | Quantitative Finance Orientation | 建立行业、研究及系统全景 | Not Started |
+| 0 | Quantitative Finance Orientation | 建立行业、研究及系统全景 | In Progress |
 | 1 | Financial Markets & Quantitative Foundations | 理解金融语义、收益风险与必要数学 | Not Started |
 | 2 | Market Data & Exploratory Research | 理解可信金融数据及其时间语义 | Not Started |
 | 3 | Alpha Research & Strategy Modeling | 将经济假设转化为可检验的信号 | Not Started |
@@ -62,7 +62,7 @@ flowchart TD
 | 5 | Portfolio Construction & Risk Management | 将研究信号转化为受约束的组合决策 | Not Started |
 | 6 | Trading Systems & Execution Infrastructure | 建立可靠的模拟交易生命周期 | Not Started |
 | 7A | Financial Machine Learning | 理解并评估金融预测模型 | Deferred / Extension |
-| 7B | Financial AI Applications | 理解金融智能工具的价值与边界 | Pending Review / Extension |
+| 7B | Financial AI Applications | 理解金融智能工具的价值与边界 | Deferred / Extension |
 
 推荐采用 Spiral Learning（螺旋式学习）：先理解完整生命周期，再围绕同一研究问题逐步增加资产范围、数据复杂度、策略假设、执行约束和工程要求。表中的先后关系是建议而非严格串行限制，不预设每个 Phase 的完成日期。
 
@@ -81,8 +81,8 @@ flowchart TD
 
 **目标：** 理解量化金融与量化交易的区别、行业分工、完整研究生命周期及系统全景。建立后续学习的共同词汇，不提前做技术选型。
 
-- [ ] **0.1 What Is Quantitative Finance** — 学科全景；数理金融、资产定价、系统化投资、量化交易、金融工程、风险及执行研究的关系。
-- [ ] **0.2 Anatomy of Financial Markets** — 市场参与者、交易所、券商、基金、做市商；价格与流动性如何形成。
+- [x] **0.1 What Is Quantitative Finance** — 学科全景；数理金融、资产定价、系统化投资、量化交易、金融工程、风险及执行研究的关系。
+- [x] **0.2 Anatomy of Financial Markets** — 市场参与者、交易所、券商、基金、做市商；价格与流动性如何形成。
 - [ ] **0.3 Anatomy of a Quantitative Strategy** — Universe、Data、Hypothesis、Signal、Portfolio、Risk、Execution、Evaluation；规则策略与统计模型。
 - [ ] **0.4 Sources of Return** — 风险溢价、Alpha/Beta、行为偏差、市场摩擦；主要策略家族与收益来源。
 - [ ] **0.5 Quantitative Research Lifecycle** — 从观察、假设、数据、实验到验证与反馈；程序正确不等于研究有效。
@@ -230,7 +230,7 @@ flowchart TD
 
 **Engineering Opportunity E1（可选）— ML Research Capabilities：** 仅在具体模型或研究需求明确后设计特征、训练、推理及实验管理能力。
 
-### Phase 7B — Financial AI Applications（金融 AI 应用，待审阅扩展）
+### Phase 7B — Financial AI Applications（金融 AI 应用，扩展）
 
 **目标：** 理解 AI 如何帮助量化研究、证据整理和工具使用，而不是建设一个与金融需求无关的通用 Agent 平台。
 
@@ -244,7 +244,7 @@ flowchart TD
 
 **Engineering Opportunity E2（可选）— Intelligent Research Integration：** 为成熟量化能力提供受控的研究工具接入。
 
-**范围待确认：** 通用 Agent 记忆、模型通信、多 Agent 编排、长期任务调度及通用 Agent Infrastructure 是否独立为另一学习方向。本版仅保留金融应用与量化系统接入知识，待 Master Session v2 审阅，不承诺正式建设 Agent 平台。
+**范围边界：** Aurum Quant 保留金融 AI 应用及量化系统接入知识。通用 Agent 记忆、模型通信、多 Agent 编排、长期任务调度及 General-purpose Agent Infrastructure 属于独立的深入专项学习方向，不在本路线中建设通用 Agent 平台。
 
 ## 5. Cross-cutting Learning Tracks — 并行学习主线
 
@@ -304,7 +304,7 @@ flowchart TD
 | Deep Learning & Reinforcement Learning | 非核心；先建立简单模型与可信评估 | 基线不足，且存在明确可验证任务 |
 | Alternative Data | 暂缓昂贵或复杂的另类数据 | 基础市场数据不足以研究具体假设 |
 | Distributed / Streaming Infrastructure | 暂不预建 Kafka、Spark、分布式数据库、复杂 Feature Store 等 | 单机资源、延迟或可靠性成为真实瓶颈 |
-| General-purpose Agent Infrastructure | 待独立学习方向评估 | 明确跨领域的 Agent 系统需求 |
+| General-purpose Agent Infrastructure | 作为独立的深入专项学习方向；Aurum Quant 仅保留金融应用与系统集成边界 | 明确跨领域的 Agent 系统需求后，在专项路线中开展 |
 | Live Trading & Cloud Production | 核心课程只覆盖模拟交易；了解未来扩展条件 | 完整验证后由学习者另行决定，并评估安全、运营、合规及成本 |
 
 ### 7.2 Instructor Reference Pool（教师参考，不是学生阅读清单）
@@ -335,22 +335,53 @@ flowchart TD
 
 | Field | Current State |
 | --- | --- |
-| Roadmap Version | 1.0.0 — Accepted |
-| Governance Session | Master Session v1：初始章程及课程路线讨论 |
-| Current Phase | Phase 0 尚未正式开始 |
-| Last Completed Lesson | None |
-| Next Action | Repository 初始化完成后，由学习者决定何时进入 Phase 0 / Lesson 0.1 |
+| Roadmap Version | 1.0.1 — Accepted |
+| Governance Session | Phase 0 Session |
+| Current Phase | Phase 0 — Quantitative Finance Orientation |
+| Phase Status | In Progress |
+| Completed Lessons | 2 / 7 |
+| Last Completed Lesson | 0.2 — Anatomy of Financial Markets |
+| Next Lesson | 0.3 — Anatomy of a Quantitative Strategy |
+| Next Action | Begin Lesson 0.3 |
 | Active Engineering Objective | None |
-| Research Experiments | 尚未开始正式研究实验 |
-| Open Questions | 见第 8.2 节 |
+| Research Experiments | None — conceptual examples only |
+| Blocking Learning Questions | None |
+| Open Governance Questions | 见第 8.2 节；不阻碍继续 Phase 0 |
 
-### 8.2 Open Questions for Master Review — 待审阅问题
+#### Confirmed Learning Outcomes — 已确认学习成果
+
+- **Lesson 0.1：** 建立了量化金融的学科全景：金融处理时间、不确定性与资源配置；Quantitative Finance、Mathematical Finance、Financial Engineering、Quantitative Trading 与自动化执行相互关联但不等同。系统化投资将主观判断转化为明确、可检验、可追溯的模型与规则；Prediction Objective 与 Investment Objective、Empirical Validity 与 System Correctness 必须分别评价，严谨的否定结果同样有效。Aurum Quant 需要并行培养 Scientific、Financial 与 Engineering Thinking。
+- **Lesson 0.2：** 理解了市场的资本配置、价格发现、流动性、风险转移与信息聚合功能，以及 Primary/Secondary Market、Venue、Broker、Dealer、Counterparty 的职责差异。价格不等同于内在价值；Bid、Ask、Last、Mid、Adjusted 与 Execution Price 具有不同语义。成交和价格变化需结合交易主动性、报价、深度与信息解释；流动性包含 Tightness、Depth、Immediacy 与 Resiliency。Market Maker 承担库存、逆向选择与运营成本；Execution、Clearing、Settlement、Custody 以及 Signal、Target Position、Order、Fill、Position、Cash 均应保持清晰领域边界。建模深度由策略、资金规模、频率与研究目标决定。
+
+以上是概念教学与学习者确认的课程覆盖成果，不表示所有相关数学模型、研究方法、延伸内容或工程实现均已掌握。
+
+#### Deferred Knowledge Dependencies — 后续学习依赖
+
+| Phase 0 已介绍的主题 | 正式学习节点 |
+| --- | --- |
+| Financial instruments and market mechanics | Phase 1.1 |
+| Returns and time value of money | Phase 1.2 |
+| Asset pricing, Alpha/Beta and market efficiency | Phase 1.7 |
+| Market data and price semantics | Phase 2 |
+| Signal research and strategy modeling | Phase 3 |
+| Execution assumptions and transaction costs | Phase 4.5 |
+| Research bias and scientific validation | Phase 4.7–4.9 |
+| Portfolio accounting and risk management | Phase 5 |
+| Market microstructure and execution | Phase 6.1 |
+| Order lifecycle, trading state and reconciliation | Phase 6.2–6.6 |
+| Financial Machine Learning | Phase 7A |
+
+这些依赖沿用现有课程，不新增 Lesson，也不表示对应后续课程已经完成。
+
+### 8.2 Ongoing Governance Questions — 持续观察问题
+
+Learning Charter 与 Learning Roadmap 已完成审阅并接受，不再需要 Master Session v2 Review。Phase 0–6 为核心课程；Phase 7A 与 7B 为扩展课程，不构成核心毕业条件。Machine Learning Platform 与 General-purpose Agent Infrastructure 分别进入更深入的专项学习；Aurum Quant 保留金融 ML、金融 AI 应用及系统集成边界。以下问题用于后续持续观察与必要时调整，不是继续当前 Lesson 的前置条件：
 
 - [ ] **Q1 — Curriculum Scope：** 核心课程是否存在遗漏、重复或过度深入的内容？Phase 0 与 Phase 1 的概览和正式教学边界是否合理？
 - [ ] **Q2 — Sequence & Dependencies：** 推荐顺序是否适合有软件工程经验、尚无系统量化背景的学习者？是否应提前开展更小的端到端研究实验？
-- [ ] **Q3 — AI Boundary：** Financial AI Applications 是否保留为 Quant 扩展专题？通用 Agent 及相关基础设施是否应作为独立学习方向？
+- [x] **Q3 — AI Boundary：** Financial AI Applications 保留为 Quant 扩展专题；通用 Agent 及相关基础设施作为独立的深入专项学习方向。
 - [ ] **Q4 — Mathematics Depth：** 数学和统计知识是否足以支撑严谨研究，且不引入当前不必要的复杂度？
-- [ ] **Q5 — Core System Boundary：** 核心终点以完整模拟交易闭环为准，是否有必要补充金融核算、数据治理、风险与运营可靠性方面的内容？
+- [ ] **Q5 — Core System Boundary：** 核心终点已确认为完整模拟交易闭环；继续观察金融核算、数据治理、风险与运营可靠性的课程深度是否充分。
 - [ ] **Q6 — Repository & Governance：** 两份核心文档、按 Phase 分会话、Roadmap 内记录进度的方式是否足够轻量且可持续？
 
 ### 8.3 Checkpoint Update Protocol — 更新协议
@@ -365,6 +396,8 @@ flowchart TD
 
 Phase 完成以 Knowledge Checkpoint 和学习者确认作为判断依据，而非课时、行数或是否完成所有候选开发。课程状态与工程状态分开记录。
 
+Conceptual Teaching 是每个 Lesson 的核心。Open Discussion、思考题和单节 Lesson Knowledge Check 均为可选内容，不阻碍进入下一节 Lesson；学习者明确要求进入下一节 Lesson，即确认当前 Lesson 完成，无需额外考试或二次确认。该确认不等同于通过所有可选检查或掌握全部延伸内容，后续仍可回顾。Phase-level Knowledge Checkpoint、Completion Summary 与 Master Session Review 继续保留。Phase Session 应主动识别 Repository 同步节点，并提供可直接交给 Coding Agent 的更新 Prompt。
+
 ### 8.4 Handoff Log — 交接记录
 
 #### Handoff 001 — Initial Curriculum Draft
@@ -375,6 +408,18 @@ Phase 完成以 Knowledge Checkpoint 和学习者确认作为判断依据，而�
 - **Draft Decisions:** Phase 0–6 为核心；Phase 7 为扩展；日频/较低频美股作为初始研究场景；通用 Agent Infrastructure 独立与否待审阅。
 - **Engineering Status:** 无已批准的新 Engineering Objective；无本轮正式实验或实现记录。
 - **Next Action:** 将本文件和 `LEARNING_CHARTER.md` 交由 Master Session v2 独立 Review，讨论修订，确认课程范围后开启 Phase 0 Session。
+
+#### Handoff 002 — Phase 0 — Checkpoint after Lesson 0.2
+
+- **Session:** Phase 0 Session
+- **Status:** In Progress
+- **Completed Lessons:** 0.1, 0.2
+- **Key Learning Outcomes:** 量化金融学科全景、金融市场结构、价格形成、流动性及交易生命周期；相关内容为概念课程覆盖，不代表后续数学、研究或工程主题均已掌握。
+- **Confirmed Decisions:** Open Discussion、思考题及单节 Knowledge Check 为可选内容；学习者明确进入下一 Lesson 即确认当前 Lesson 完成；Phase 0–6 为核心课程，Phase 7A/7B 为扩展课程；不再需要 Master Session v2 Review。
+- **Engineering Status:** None
+- **Research Status:** None — conceptual examples only
+- **Blocking Questions:** None
+- **Next Action:** Begin Lesson 0.3 — Anatomy of a Quantitative Strategy
 
 未来每次交接可追加一个简短条目；较长的学习总结应另存为笔记并在这里链接，避免目录膨胀。
 
@@ -398,5 +443,6 @@ LEARNING_ROADMAP.md（包括当前检查点、未解决问题、交接记录及�
 
 | Version | Change | Status |
 | --- | --- | --- |
+| 1.0.1 | 记录 Phase 0 Lesson 0.1–0.2 完成状态、教学流程调整、核心与扩展课程边界及最新 Session Handoff；移除 Master v2 Review 作为当前前置条件 | Accepted |
 | 1.0.0 | 学习者确认接受 Learning Charter 与 Learning Roadmap；课程内容、Lesson 编号及架构原则保持不变 | Accepted |
 | 0.1.0 | 建立初始知识地图、Phase/Lesson 目录、工程候选节点、扩展专题及内嵌进度管理 | Draft — pending Master v2 review |

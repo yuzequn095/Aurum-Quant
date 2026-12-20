@@ -1,6 +1,6 @@
 # Aurum Quant — Learning & Exploration Roadmap
 
-> Version: 1.0.2 · Status: Accepted
+> Version: 1.0.3 · Status: Accepted
 > 本文是课程目录、知识依赖及学习进度的统一信息源。长期目标、教学原则及协作方式见 [LEARNING_CHARTER.md](./LEARNING_CHARTER.md)。  
 > 本路线已完成审阅并由学习者确认接受；它仍是学习与探索路线，不是已承诺的工程 Milestone 计划。
 
@@ -85,8 +85,8 @@ flowchart TD
 - [x] **0.2 Anatomy of Financial Markets** — 市场参与者、交易所、券商、基金、做市商；价格与流动性如何形成。
 - [x] **0.3 Anatomy of a Quantitative Strategy** — Universe、Data、Hypothesis、Signal、Portfolio、Risk、Execution、Evaluation；规则策略与统计模型。
 - [x] **0.4 Sources of Return** — 风险溢价、Alpha/Beta、行为偏差、市场摩擦；主要策略家族与收益来源。
-- [ ] **0.5 Quantitative Research Lifecycle** — 从观察、假设、数据、实验到验证与反馈；程序正确不等于研究有效。
-- [ ] **0.6 Anatomy of a Quantitative System** — 数据、信号、目标仓位、订单、成交、现金与持仓的概念边界；研究、回测及交易环境的关系。
+- [x] **0.5 Quantitative Research Lifecycle** — 从观察、假设、数据、实验到验证与反馈；程序正确不等于研究有效。
+- [x] **0.6 Anatomy of a Quantitative System** — 数据、信号、目标仓位、订单、成交、现金与持仓的概念边界；研究、回测及交易环境的关系。
 - [ ] **0.7 From Personal Research to Institutional Trading** — 个人投资者与机构系统的规模、频率、成本、组织分工及架构 Trade-offs。
 
 **Learning Mode：** 概念教学、案例分析、流程图、知识讨论。
@@ -335,14 +335,14 @@ flowchart TD
 
 | Field | Current State |
 | --- | --- |
-| Roadmap Version | 1.0.2 — Accepted |
+| Roadmap Version | 1.0.3 — Accepted |
 | Governance Session | Phase 0 Session |
 | Current Phase | Phase 0 — Quantitative Finance Orientation |
 | Phase Status | In Progress |
-| Completed Lessons | 4 / 7 |
-| Last Completed Lesson | 0.4 — Sources of Return |
-| Next Lesson | 0.5 — Quantitative Research Lifecycle |
-| Next Action | Begin Lesson 0.5 |
+| Completed Lessons | 6 / 7 |
+| Last Completed Lesson | 0.6 — Anatomy of a Quantitative System |
+| Next Lesson | 0.7 — From Personal Research to Institutional Trading |
+| Next Action | Begin Lesson 0.7 |
 | Active Engineering Objective | None |
 | Research Experiments | None — conceptual examples only |
 | Blocking Learning Questions | None |
@@ -354,8 +354,10 @@ flowchart TD
 - **Lesson 0.2：** 理解了市场的资本配置、价格发现、流动性、风险转移与信息聚合功能，以及 Primary/Secondary Market、Venue、Broker、Dealer、Counterparty 的职责差异。价格不等同于内在价值；Bid、Ask、Last、Mid、Adjusted 与 Execution Price 具有不同语义。成交和价格变化需结合交易主动性、报价、深度与信息解释；流动性包含 Tightness、Depth、Immediacy 与 Resiliency。Market Maker 承担库存、逆向选择与运营成本；Execution、Clearing、Settlement、Custody 以及 Signal、Target Position、Order、Fill、Position、Cash 均应保持清晰领域边界。建模深度由策略、资金规模、频率与研究目标决定。
 - **Lesson 0.3：** 完整量化策略是具有目标、信息输入、决策规则、风险约束和评价机制的投资决策过程，而非单一预测模型。Universe、Data、Hypothesis、Signal、Portfolio、Risk、Execution 与 Evaluation 共同定义策略；Universe 本身会影响收益、风险、成本与可交易性，Dynamic Universe、Point-in-time Data 及当时的信息可得性决定历史研究是否有效。Feature、Factor Score/Return/Exposure、Label、Forecast、Signal、Portfolio Target 与 Order 具有不同语义；Signal 不等于目标组合或订单，正向 Signal 仍可能因调仓产生卖单，相同 Signal 也可因组合构建而产生不同收益和风险。Data Frequency、Signal Frequency、Forecast Horizon 与 Rebalancing Frequency 是不同时间维度；评价需区分 Signal、Strategy、Portfolio 与 Execution，并分别验证 Statistical Significance、Economic Significance 和 Tradability。Risk Management 覆盖组合、流动性、模型、执行与运营风险，不止止损。Rule-based、Statistical Model 和 ML 是可组合的方法，不是完整策略或必须对应独立软件模块。虚构的 Monthly Cross-sectional Momentum 案例仅用于串联 Universe、Feature、Signal、Target、Risk、Order、Fill、Cash、Position 与 NAV；QuantConnect LEAN 仅用于理解 Separation of Concerns，未选定框架、参数或证明策略有效。
 - **Lesson 0.4：** 市场整体收益不必为零和，但相对基准的超额收益具有竞争性；潜在收益来源包括经济增长、风险补偿、信息优势、行为偏差、市场摩擦与金融中介服务，Luck 不是可靠的预期收益来源。Risk Premium 是预期补偿而非保证收益，并非所有风险都有正的市场补偿；Systematic 与 Idiosyncratic Risk、Beta 与总体风险、跑赢基准与模型依赖的 Alpha 均须区分。CAPM 与包含市场、规模、价值、动量等暴露的 Factor Model 是解释收益的基准但有假设与局限；单期风险调整后超额收益或正 Alpha 不能自动证明长期能力。EMH、Information Costs、Grossman–Stiglitz、Limits to Arbitrage 与 Joint Hypothesis Problem 共同说明市场竞争和异常收益解释的边界。Behavioral Finance 提供 Underreaction、Overreaction、Momentum 与 Reversal 的候选机制，但不是已证实的普遍规律；Cross-sectional/Time-series Momentum 和不同尺度下的 Mean Reversion 需区分，Statistical Arbitrage 通常也不是严格无风险套利。策略研究应同时检验 Economic Rationale、Empirical Evidence、Economic Value 与 Implementability，并考虑 Alpha Decay、Crowding、Regime Change、Capacity、Research Bias 与 Tail Risk。Momentum、Trend Following、Mean Reversion、Statistical Arbitrage/Pairs、Value & Quality、Event-driven、Carry 和 Market Making 仅完成概念介绍，尚未验证盈利能力或形成正式研究实验；个人投资者可能具有规模、期限和灵活性优势，但这不保证 Alpha。
+- **Lesson 0.5：** 建立了从 Market Observation、Hypothesis、Data Preparation、Experimental Design、Signal Research、Strategy Backtesting、Validation 到 Research Decision 的完整研究生命周期，以及研究与模拟交易之间的反馈关系。System Correctness、Historical Performance、Empirical Validity、Economic Viability 与未来有效性不能相互替代；Hypothesis-driven/Data-driven、Exploratory/Confirmatory Research 也需区分，发现数据不能同时充当独立验证证据。Falsifiability、Null Hypothesis、Economic Rationale、Benchmark、Baseline 与 Ablation Study 用于形成可检验研究；Look-ahead、Survivorship、Overfitting、Multiple Testing 和 Research Degrees of Freedom 是主要风险。In-sample/Out-of-sample、Chronological Split、Walk-forward、Parameter Sensitivity 与 Robustness Testing 各有适用边界；Statistical Significance、Economic Significance 与 Tradability 需分别评价。Reproducibility、Experiment Tracking 和 Negative Results 支持 Advance、Revise、Reject 或 Defer 等研究决策。AI 可提高效率但不会自动增加独立证据，缺乏治理的自动化可能放大过拟合；Paper Trading 提供前向和运行流程证据，但不保证实盘表现。
+- **Lesson 0.6：** 建立 Financial Decision Loop（Observe → Decide → Act → Update → Feedback），理解 Market Data、Research、Signal、Portfolio、Risk、OMS、EMS、Accounting、Evaluation 与 Monitoring 的职责，以及 Market Data → Feature → Signal → Portfolio Target → Order → Fill → Position/Cash 的领域边界。Desired State 与 Actual State 不同；Target Position、Current Position 和 Outstanding Orders 必须共同解释，正向 Signal 不一定产生买单，已提交订单也不等于成交。订单可部分成交且与 Fill 为一对多关系，现金、持仓与 NAV 应按实际金融事件更新。Investment Risk 与 Operational Risk 贯穿组合构建、交易前、执行中和交易后；Event/Command、Idempotency、Order Identity 与 Reconciliation 对可靠金融状态尤为重要。Research Evaluation、Investment Evaluation 与 Operational Monitoring，以及 Research、Backtesting、Paper、Live Trading 的目的、时钟、数据、执行和账户状态均须区分。Shared Core / Isolated State、Ports and Adapters、DDD 与 Event-driven Architecture 提供概念工具，但 Logical Modularity 不等于 Microservices；QuantConnect LEAN 与 NautilusTrader 仅作为成熟系统参考，未据此选择框架、语言、部署或正式架构。
 
-以上是概念教学与学习者确认的课程覆盖成果，不表示所有相关数学模型、研究方法、延伸内容或工程实现均已掌握。
+以上是概念教学与学习者确认的课程覆盖成果，不表示已经通过正式能力考核，也不表示所有相关数学模型、研究方法、延伸内容或工程实现均已掌握。
 
 #### Deferred Knowledge Dependencies — 后续学习依赖
 
@@ -364,13 +366,12 @@ flowchart TD
 | Financial instruments and market mechanics | Phase 1.1 |
 | Returns and time value of money | Phase 1.2 |
 | Risk, correlation, covariance and tail risk | Phase 1.4 |
-| Statistical inference and hypothesis testing | Phase 1.5 |
+| Statistical inference, experiment design, hypothesis testing and economic rationale | Phase 1.5, 3.1 |
 | Regression, coefficients and residuals | Phase 1.6 |
 | CAPM, Alpha/Beta, risk premium and market efficiency | Phase 1.7 |
 | Time-series dependence and stationarity | Phase 1.8 |
 | Market data and price semantics | Phase 2 |
 | Historical Universe and point-in-time data | Phase 2.2, 2.4 |
-| Hypothesis and economic rationale | Phase 3.1 |
 | Feature, Signal, Label and Forecast | Phase 3.2 |
 | Cross-sectional momentum and trend following | Phase 3.3 |
 | Mean reversion, statistical arbitrage and cointegration | Phase 3.4 |
@@ -379,12 +380,19 @@ flowchart TD
 | Signal evaluation and strategy specification | Phase 3.7–3.8 |
 | Execution assumptions and transaction costs | Phase 4.5 |
 | Performance metrics and benchmarking | Phase 4.6 |
-| Research bias and robustness testing | Phase 4.7–4.8 |
+| Research bias and multiple testing | Phase 4.7 |
+| Out-of-sample validation and walk-forward testing | Phase 4.8 |
+| Experiment tracking and reproducibility | Phase 4.9 |
+| Backtesting architecture and validation | Phase 4.10 |
 | Portfolio accounting | Phase 5.1 |
 | Portfolio construction and optimization | Phase 5.2–5.5 |
+| Target portfolio and risk boundaries | Phase 5.5, 5.9 |
 | Factor exposure, tail risk and return attribution | Phase 5.6–5.8 |
 | Market microstructure and execution | Phase 6.1 |
-| Order lifecycle, trading state and reconciliation | Phase 6.2–6.6 |
+| Order lifecycle and execution management | Phase 6.2–6.3 |
+| Event-driven trading and state management | Phase 6.4–6.6 |
+| Operational risk and paper trading boundaries | Phase 6.7–6.8 |
+| End-to-end system architecture | Phase 6.9 |
 | Financial Machine Learning | Phase 7A |
 
 这些依赖沿用现有课程，不新增 Lesson，也不表示对应后续课程已经完成。
@@ -451,6 +459,18 @@ Conceptual Teaching 是每个 Lesson 的核心。Open Discussion、思考题和�
 - **Blocking Questions:** None
 - **Next Action:** Begin Lesson 0.5 — Quantitative Research Lifecycle
 
+#### Handoff 004 — Phase 0 — Checkpoint after Lesson 0.6
+
+- **Session:** Phase 0 Session
+- **Status:** In Progress
+- **Completed Lessons:** 0.1–0.6
+- **Key Learning Outcomes:** 科学研究生命周期、研究偏差与验证方法、研究可复现性、量化系统核心组件、金融领域模型、交易状态与核算、研究/回测/交易环境边界。
+- **Confirmed Decisions:** 沿用现有 Charter 与 Roadmap；无新增课程范围或工程架构决策。
+- **Engineering Status:** None
+- **Research Status:** None — conceptual examples only
+- **Blocking Questions:** None
+- **Next Action:** Begin Lesson 0.7 — From Personal Research to Institutional Trading
+
 未来每次交接可追加一个简短条目；较长的学习总结应另存为笔记并在这里链接，避免目录膨胀。
 
 ### 8.5 New Session Bootstrap Prompt — 新会话启动模板
@@ -473,6 +493,7 @@ LEARNING_ROADMAP.md（包括当前检查点、未解决问题、交接记录及�
 
 | Version | Change | Status |
 | --- | --- | --- |
+| 1.0.3 | 记录 Phase 0 Lesson 0.5–0.6 完成状态、核心学习成果、后续知识依赖及最新 Session Handoff | Accepted |
 | 1.0.2 | 记录 Phase 0 Lesson 0.3–0.4 完成状态、核心学习成果、后续知识依赖及最新 Session Handoff | Accepted |
 | 1.0.1 | 记录 Phase 0 Lesson 0.1–0.2 完成状态、教学流程调整、核心与扩展课程边界及最新 Session Handoff；移除 Master v2 Review 作为当前前置条件 | Accepted |
 | 1.0.0 | 学习者确认接受 Learning Charter 与 Learning Roadmap；课程内容、Lesson 编号及架构原则保持不变 | Accepted |

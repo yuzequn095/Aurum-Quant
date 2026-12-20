@@ -26,12 +26,13 @@ Technology choices and production architecture are intentionally deferred until 
 
 - [Learning Charter](docs/LEARNING_CHARTER.md) — the project's goals, principles, roles, scope, and governance.
 - [Learning Roadmap](docs/LEARNING_ROADMAP.md) — the curriculum, knowledge dependencies, progress, and session handoff state.
+- [Phase 0 Summary](docs/notes/phase-0/summary.md) — the detailed outcomes, assessment record, completion notes, and deferred dependencies captured at the end of Phase 0.
 
 Together, these documents are the source of truth for future learning, research, and cross-session collaboration.
 
 ## Project Status
 
-Repository initialization is complete. Phase 0 — Quantitative Finance Orientation is complete, including its Knowledge Checkpoint; documented reinforcement topics remain, and the Master Session completion review is pending. Phase 1 has not started. No quantitative finance functionality, engineering environment, or production infrastructure has been initialized.
+Repository initialization is complete. Phase 0 — Quantitative Finance Orientation is complete, including its Knowledge Checkpoint, and has passed Master Review. Phase 1 is authorized but has not started; the next lesson is 1.1 — Financial Instruments & Market Mechanics. Documented reinforcement topics remain, with no new engineering objective or formal research experiment. No quantitative finance functionality, engineering environment, or production infrastructure has been initialized.
 
 ## Relationship with Aurum
 
